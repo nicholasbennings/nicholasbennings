@@ -32,3 +32,6 @@ My goals are to build well-documented projects, gain experience developing relia
 
 My pinned repositories below showcase my projects. I'll continue refining their documentation and adding work as I progress through my graduate program.
 
+## Resume
+
+[View my resume](./Nicholas_Bennings_Resume.pdf)
