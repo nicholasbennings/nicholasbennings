@@ -2,35 +2,42 @@
 
 I'm a master's student studying Computer Science and AI at Boston University. I earned my BS in Computer Science from the University of Colorado Colorado Springs (UCCS) in May 2025, with a focus on software engineering.
 
-I'm interested in building practical, usable software and pursuing opportunities in software engineering or cybersecurity. I hope to contribute to mission-focused projects in a collaborative team environment.
+I'm interested in cybersecurity, security operations, artificial intelligence, and software engineering. My goal is to apply my technical knowledge to real-world challenges and contribute to mission-focused projects in a collaborative team environment.
 
 ## Professional Background
 
-Previously, I worked as a Technical Support Engineer at Tek Experts, troubleshooting software, configuration, and system issues in Linux and networked environments. This experience strengthened my debugging, technical documentation, and collaborative problem-solving skills.
+I recently completed a Tier 1 SOC Analyst internship with Centurion Cyber Training Solutions, where I monitored and investigated security alerts, analyzed NetFlow traffic, and conducted proactive threat hunting to support the protection of critical infrastructure partner networks. I utilized cybersecurity tools including Netography, VirusTotal, and AbuseIPDB.
+
+Previously, I worked as a Technical Support Engineer at Tek Experts, providing technical support to Microsoft Azure customers and specializing in cloud billing and subscription management.
 
 ## Technical Skills
 
-- Languages and scripting: Python, C, Bash
-- Systems: Linux, systems programming, and networking
-- Development practices: debugging, software testing, regression testing, and technical documentation
-- Security: threat modeling, risk assessment, and security architecture
+- **Cybersecurity:** Security operations, threat hunting, threat intelligence, security alert investigation, and indicators of compromise (IOCs)
+- **Security Tools:** Netography, VirusTotal, and AbuseIPDB
+- **Networking:** TCP/IP, NetFlow analysis, and network security
+- **Programming and Scripting:** Python, C, and Bash
+- **Cloud and Systems:** Microsoft Azure and Linux
+- **Security Engineering:** Threat modeling, risk assessment, and security architecture
+- **Development Practices:** Debugging, software testing, and technical documentation
 
 ## Technical Interests
 
-- Software engineering and application development
-- Cybersecurity and secure software
+- Security operations and cyber defense
+- Threat hunting and incident response
+- Network and cloud security
 - Artificial intelligence and machine learning
-- Applying computer science to real-world problems
+- Software engineering and secure application development
+- Applications of artificial intelligence in cybersecurity
 
 ## Current Learning and Goals
 
-Through my graduate studies, I'm expanding my knowledge of computer science and AI while strengthening my programming, problem-solving, and software development skills.
+Through my graduate studies and independent projects, I'm expanding my knowledge of computer science, artificial intelligence, and cybersecurity.
 
-My goals are to build well-documented projects, gain experience developing reliable and secure applications, and demonstrate my growth through this portfolio.
+My goals are to strengthen my technical skills, develop practical and well-documented projects, and explore how artificial intelligence can improve threat detection and security operations.
 
 ## Explore My Work
 
-My pinned repositories below showcase my projects. I'll continue refining their documentation and adding work as I progress through my graduate program.
+My pinned repositories below showcase my technical projects. I'll continue developing and documenting projects in cybersecurity, software engineering, and artificial intelligence as I progress through my graduate program.
 
 ## Resume
 
