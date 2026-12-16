@@ -34,4 +34,4 @@ My pinned repositories below showcase my projects. I'll continue refining their 
 
 ## Resume
 
-[View my resume](./Nicholas Bennings Professional Resume.pdf)
+[View my resume](https://github.com/nicholasbennings/nicholasbennings/blob/main/Nicholas%20Bennings%20Professional%20Resume.pdf)
